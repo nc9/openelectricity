@@ -42,7 +42,7 @@
 		>
 			<a href="/" class="">
 				<h1 class="m-0 w-[200px]">
-					<img class="block" src="/img/logo.svg" alt="Open Electricity" />
+					<img class="block" src="/img/logo.svg" alt="Open Electricity" loading="eager" />
 				</h1>
 			</a>
 		</div>
