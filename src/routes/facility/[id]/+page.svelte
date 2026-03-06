@@ -1,6 +1,7 @@
 <script>
 	import { fade } from 'svelte/transition';
 	import { PortableText, toPlainText } from '@portabletext/svelte';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	import { byProp } from '$lib/utils/sort';
 	import { selectedRangeLabel, selectedIntervalLabel } from '../store';
 	import RangeIntervalSelection from './RangeIntervalSelection.svelte';
@@ -42,7 +43,12 @@
 
 			{#if mainPhoto}
 				<div>
-					<img class="rounded-md sm:max-w-[300px]" src={mainPhoto.url} alt={mainPhoto.caption} />
+					<LazyImage
+						class="rounded-md sm:max-w-[300px]"
+						src={mainPhoto.url}
+						alt={mainPhoto.caption}
+						eager={true}
+					/>
 				</div>
 			{/if}
 		</div>

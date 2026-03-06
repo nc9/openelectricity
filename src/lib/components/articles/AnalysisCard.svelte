@@ -1,6 +1,7 @@
 <script>
 	import { format, parse } from 'date-fns';
 	import { urlFor } from '$lib/sanity';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 
 	/**
 	 * @typedef {Object} Props
@@ -57,13 +58,13 @@
 				{#each article.author as author, i (i)}
 					<span class={`w-16 h-16 block grayscale relative ${i > 0 ? '-left-2' : 'left-0'}`}>
 						{#if author.image}
-							<img
+							<LazyImage
 								class="rounded-full border border-white"
 								src={urlFor(author.image).width(100).height(100).url()}
 								alt={author.image.alt}
 							/>
 						{:else}
-							<img class="rounded-full border border-white p-2" src="/favicon.png" alt="author" />
+							<LazyImage class="rounded-full border border-white p-2" src="/favicon.png" alt="author" />
 						{/if}
 					</span>
 				{/each}
@@ -79,7 +80,7 @@
 			</div>
 		</div>
 		{#if hasCover && !isSpecialCard}
-			<img src={urlFor(article.cover).width(1020).height(574).url()} alt={article.cover.alt} />
+			<LazyImage src={urlFor(article.cover).width(1020).height(574).url()} alt={article.cover.alt} />
 		{/if}
 	</div>
 </a>

@@ -16,6 +16,7 @@
 	import FormSelect from '$lib/components/form-elements/Select.svelte';
 	import RangeDropdown from '$lib/components/ui/range-slider/RangeDropdown.svelte';
 	import RangeSlider from '$lib/components/ui/range-slider/RangeSlider.svelte';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 
 	import {
 		regions,
@@ -508,7 +509,7 @@
 					class="flex items-center cursor-pointer"
 					title="Exit full screen"
 				>
-					<img src="/logo-mark.png" alt="Open Electricity" class="h-10 w-auto" />
+					<LazyImage src="/logo-mark.png" alt="Open Electricity" class="h-10 w-auto" />
 				</button>
 			{/if}
 

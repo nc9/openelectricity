@@ -2,6 +2,7 @@
 	import Meta from '$lib/components/Meta.svelte';
 	import SignUpForm from '$lib/components/SignUpForm.svelte';
 	import ArrowTopRightOnSquare from '$lib/icons/ArrowTopRightOnSquare.svelte';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 </script>
 
 <Meta
@@ -37,7 +38,7 @@
 	<div class="grid grid-cols-1 md:grid-cols-3 gap-12 mt-8">
 		<div class="flex flex-col gap-6">
 			<div class="mb-2">
-				<img src="/img/newsletter/Newsletter_Dispatch.png" alt="The Dispatch" />
+				<LazyImage src="/img/newsletter/Newsletter_Dispatch.png" alt="The Dispatch" />
 			</div>
 			<h3 class="mb-0">The Dispatch</h3>
 			<p class="text-mid-grey">
@@ -49,7 +50,7 @@
 
 		<div class="flex flex-col gap-6">
 			<div class="mb-2">
-				<img src="/img/newsletter/Newsletter_Reality-Check.png" alt="Reality Check" />
+				<LazyImage src="/img/newsletter/Newsletter_Reality-Check.png" alt="Reality Check" />
 			</div>
 			<h3 class="mb-0">Reality Check</h3>
 			<p class="text-mid-grey">
@@ -61,7 +62,7 @@
 
 		<div class="flex flex-col gap-6">
 			<div class="mb-2">
-				<img src="/img/newsletter/Newsletter_Updates.png" alt="Platform Updates" />
+				<LazyImage src="/img/newsletter/Newsletter_Updates.png" alt="Platform Updates" />
 			</div>
 			<h3 class="mb-0">Platform Updates</h3>
 			<p class="text-mid-grey">
