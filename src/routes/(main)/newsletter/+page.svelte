@@ -37,7 +37,7 @@
 	<div class="grid grid-cols-1 md:grid-cols-3 gap-12 mt-8">
 		<div class="flex flex-col gap-6">
 			<div class="mb-2">
-				<img src="/img/newsletter/Newsletter_Dispatch.png" alt="The Dispatch" />
+				<img src="/img/newsletter/Newsletter_Dispatch.png" alt="The Dispatch" loading="lazy" />
 			</div>
 			<h3 class="mb-0">The Dispatch</h3>
 			<p class="text-mid-grey">
@@ -49,7 +49,11 @@
 
 		<div class="flex flex-col gap-6">
 			<div class="mb-2">
-				<img src="/img/newsletter/Newsletter_Reality-Check.png" alt="Reality Check" />
+				<img
+					src="/img/newsletter/Newsletter_Reality-Check.png"
+					alt="Reality Check"
+					loading="lazy"
+				/>
 			</div>
 			<h3 class="mb-0">Reality Check</h3>
 			<p class="text-mid-grey">
@@ -61,7 +65,7 @@
 
 		<div class="flex flex-col gap-6">
 			<div class="mb-2">
-				<img src="/img/newsletter/Newsletter_Updates.png" alt="Platform Updates" />
+				<img src="/img/newsletter/Newsletter_Updates.png" alt="Platform Updates" loading="lazy" />
 			</div>
 			<h3 class="mb-0">Platform Updates</h3>
 			<p class="text-mid-grey">
