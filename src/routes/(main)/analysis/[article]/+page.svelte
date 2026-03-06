@@ -53,12 +53,14 @@
 										class="rounded-full border border-white"
 										src={urlFor(author.image).width(100).height(100).url()}
 										alt={author.image.alt}
+										loading="lazy"
 									/>
 								{:else}
 									<img
 										class="rounded-full border border-white p-2"
 										src="/favicon.png"
 										alt="author"
+										loading="lazy"
 									/>
 								{/if}
 							</span>
@@ -89,7 +91,12 @@
 {#if hasCover}
 	<div class="max-w-none lg:container pb-12 md:py-4 relative z-10">
 		<figure>
-			<img class="mx-auto block" src={urlFor(data.cover).height(1390).url()} alt={data.cover.alt} />
+			<img
+				class="mx-auto block"
+				src={urlFor(data.cover).height(1390).url()}
+				alt={data.cover.alt}
+				loading="lazy"
+			/>
 			{#if data.cover.alt}
 				<figcaption>{data.cover.alt}</figcaption>
 			{/if}
@@ -124,6 +131,7 @@
 						class="rounded-full border border-white"
 						src={urlFor(author.image).width(100).height(100).url()}
 						alt={author.image.alt}
+						loading="lazy"
 					/>
 				</span>
 			{/each}

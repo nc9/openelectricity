@@ -18,9 +18,14 @@
 
 <figure class="py-12 my-12">
 	{#if hasStyle}
-		<img class="border rounded-xl shadow-lg" src={hasImageUrl} alt={portableText.value.alt} />
+		<img
+			class="border rounded-xl shadow-lg"
+			src={hasImageUrl}
+			alt={portableText.value.alt}
+			loading="lazy"
+		/>
 	{:else}
-		<img src={hasImageUrl} alt={portableText.value.alt} />
+		<img src={hasImageUrl} alt={portableText.value.alt} loading="lazy" />
 	{/if}
 
 	{#if portableText.value.alt}
