@@ -176,7 +176,7 @@
 <div class="bg-light-warm-grey">
 	<section class="md:container py-12">
 		<div class="flex items-center gap-2 justify-between md:justify-center pl-10 pr-5 md:px-0">
-			<h2 class="text-xl md:text-2xl mb-0 md:mb-12">Records</h2>
+			<h1 class="text-xl md:text-2xl mb-0 md:mb-12 uppercase font-space font-medium tracking-widest pt-32">Records</h1>
 			<!-- <div class="md:hidden flex justify-center text-sm">
 				<FormSelect
 					options={regions.map((r) => ({ label: r.longLabel, value: r.value }))}
