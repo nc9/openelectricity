@@ -42,7 +42,12 @@
 
 			{#if mainPhoto}
 				<div>
-					<img class="rounded-md sm:max-w-[300px]" src={mainPhoto.url} alt={mainPhoto.caption} />
+					<img
+						class="rounded-md sm:max-w-[300px]"
+						src={mainPhoto.url}
+						alt={mainPhoto.caption}
+						loading="lazy"
+					/>
 				</div>
 			{/if}
 		</div>

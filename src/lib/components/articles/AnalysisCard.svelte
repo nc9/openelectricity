@@ -61,9 +61,15 @@
 								class="rounded-full border border-white"
 								src={urlFor(author.image).width(100).height(100).url()}
 								alt={author.image.alt}
+								loading="lazy"
 							/>
 						{:else}
-							<img class="rounded-full border border-white p-2" src="/favicon.png" alt="author" />
+							<img
+								class="rounded-full border border-white p-2"
+								src="/favicon.png"
+								alt="author"
+								loading="lazy"
+							/>
 						{/if}
 					</span>
 				{/each}
@@ -79,7 +85,11 @@
 			</div>
 		</div>
 		{#if hasCover && !isSpecialCard}
-			<img src={urlFor(article.cover).width(1020).height(574).url()} alt={article.cover.alt} />
+			<img
+				src={urlFor(article.cover).width(1020).height(574).url()}
+				alt={article.cover.alt}
+				loading="lazy"
+			/>
 		{/if}
 	</div>
 </a>

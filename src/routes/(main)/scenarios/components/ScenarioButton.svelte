@@ -65,7 +65,11 @@
 
 		<div class="flex items-center text-mid-grey justify-between text-xs">
 			<span class="w-20 grayscale">
-				<img src={/** @type {any} */ (modelLogoPath)[model.organisation]} alt="{model.organisation} logo" />
+				<img
+					src={/** @type {any} */ (modelLogoPath)[model.organisation]}
+					alt="{model.organisation} logo"
+					loading="lazy"
+				/>
 			</span>
 			<div>
 				{model.year}

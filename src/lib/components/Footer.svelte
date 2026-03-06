@@ -11,11 +11,17 @@
 		<div class="container max-w-none lg:container">
 			<div class="flex flex-col md:flex-row gap-8 md:gap-0">
 				<div class="flex items-center justify-center shrink-0">
-					<img src="/img/logo.svg" alt="Open Electricity logo" class="block h-8 w-auto mr-8 mt-2" />
+					<img
+						src="/img/logo.svg"
+						alt="Open Electricity logo"
+						class="block h-8 w-auto mr-8 mt-2"
+						loading="lazy"
+					/>
 					<img
 						src="/img/superpower-new.svg"
 						alt="The Superpower Institute logo"
 						class="block h-12 w-auto"
+						loading="lazy"
 					/>
 				</div>
 				<div class="text-center md:shrink md:px-12 md:text-left text-base">
@@ -44,9 +50,9 @@
 					work. We acknowledge their Elders, past and present.
 				</p>
 				<p class="flex">
-					<img class="h-8 mr-4" src="/img/aboriginal-flag.svg" alt="Aboriginal flag" />
-					<img class="h-8 mr-4" src="/img/lgbtqi-flag.svg" alt="LGBTQI flag" />
-					<img class="h-8" src="/img/tsi-flag.svg" alt="Torres Strait Islands flag" />
+					<img class="h-8 mr-4" src="/img/aboriginal-flag.svg" alt="Aboriginal flag" loading="lazy" />
+					<img class="h-8 mr-4" src="/img/lgbtqi-flag.svg" alt="LGBTQI flag" loading="lazy" />
+					<img class="h-8" src="/img/tsi-flag.svg" alt="Torres Strait Islands flag" loading="lazy" />
 				</p>
 			</div>
 			<div class="mt-16 md:mt-0">
@@ -84,13 +90,19 @@
 				<div class="flex items-center justify-between mt-16">
 					<div class="flex gap-8 items-center">
 						<a href="https://openmethane.org" target="_blank">
-							<img src="/img/om-new.svg" alt="Open Methane logo" class="block h-7 w-auto mt-2" />
+							<img
+								src="/img/om-new.svg"
+								alt="Open Methane logo"
+								class="block h-7 w-auto mt-2"
+								loading="lazy"
+							/>
 						</a>
 						<a href="https://www.superpowerinstitute.com.au/" target="_blank">
 							<img
 								src="/img/superpower-new.svg"
 								alt="The Superpower Institute logo"
 								class="block h-10 w-auto"
+								loading="lazy"
 							/>
 						</a>
 					</div>

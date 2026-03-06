@@ -178,6 +178,7 @@
 					class="rounded-full border border-white"
 					alt="Open Electricity"
 					src="https://cdn.sanity.io/images/bjedimft/production/733425af36605bbe3df6a7b053e99f1eea24520c-512x512.png?w=50&amp;h=50"
+					loading="lazy"
 				/>
 			</a>
 		</div>

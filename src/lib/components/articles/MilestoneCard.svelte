@@ -32,6 +32,7 @@
 			class="rounded-b-lg"
 			src={urlFor(article.cover).width(1020).height(574).url()}
 			alt={article.cover.alt}
+			loading="lazy"
 		/>
 	{:else}
 		<div
