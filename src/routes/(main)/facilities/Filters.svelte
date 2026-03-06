@@ -508,7 +508,7 @@
 					class="flex items-center cursor-pointer"
 					title="Exit full screen"
 				>
-					<img src="/logo-mark.png" alt="Open Electricity" class="h-10 w-auto" />
+					<img src="/logo-mark.png" alt="Open Electricity logo" class="h-10 w-auto" />
 				</button>
 			{/if}
 

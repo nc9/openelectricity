@@ -52,13 +52,13 @@
 									<img
 										class="rounded-full border border-white"
 										src={urlFor(author.image).width(100).height(100).url()}
-										alt={author.image.alt}
+										alt={author.image.alt || author.name}
 									/>
 								{:else}
 									<img
 										class="rounded-full border border-white p-2"
 										src="/favicon.png"
-										alt="author"
+										alt={author.name}
 									/>
 								{/if}
 							</span>
@@ -123,7 +123,7 @@
 					<img
 						class="rounded-full border border-white"
 						src={urlFor(author.image).width(100).height(100).url()}
-						alt={author.image.alt}
+						alt={author.image.alt || author.name}
 					/>
 				</span>
 			{/each}
