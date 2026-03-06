@@ -41,9 +41,9 @@
 			class:z-9999={mobileNavActive}
 		>
 			<a href="/" class="">
-				<h1 class="m-0 w-[200px]">
+				<div class="m-0 w-[200px] font-bold text-xl">
 					<img class="block" src="/img/logo.svg" alt="Open Electricity" />
-				</h1>
+				</div>
 			</a>
 		</div>
 

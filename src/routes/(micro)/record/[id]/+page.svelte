@@ -52,9 +52,9 @@
 						<FuelTechIcon fuelTech={ftId} sizeClass={16} />
 					</span>
 
-					<h2 class="leading-3xl text-3xl font-medium mb-0">
+					<h1 class="leading-3xl text-3xl font-medium mb-0">
 						{pageTitle}
-					</h2>
+					</h1>
 				</div>
 
 				<div
