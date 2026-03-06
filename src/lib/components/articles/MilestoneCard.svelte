@@ -1,6 +1,7 @@
 <script>
 	import { format, parse } from 'date-fns';
 	import { urlFor } from '$lib/sanity';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	import FuelTechTag from '$lib/components/FuelTechTag.svelte';
 
 	/**
@@ -28,7 +29,7 @@
 	</header>
 
 	{#if article.cover}
-		<img
+		<LazyImage
 			class="rounded-b-lg"
 			src={urlFor(article.cover).width(1020).height(574).url()}
 			alt={article.cover.alt}

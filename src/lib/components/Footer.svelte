@@ -1,6 +1,7 @@
 <script>
 	import { version } from '$app/environment';
 	import { ScrollText } from '@lucide/svelte';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	import ApiStatus from './ApiStatus.svelte';
 	import SectionLink from './SectionLink.svelte';
 	import SignUpForm from './SignUpForm.svelte';
@@ -11,8 +12,8 @@
 		<div class="container max-w-none lg:container">
 			<div class="flex flex-col md:flex-row gap-8 md:gap-0">
 				<div class="flex items-center justify-center shrink-0">
-					<img src="/img/logo.svg" alt="Open Electricity logo" class="block h-8 w-auto mr-8 mt-2" />
-					<img
+					<LazyImage src="/img/logo.svg" alt="Open Electricity logo" class="block h-8 w-auto mr-8 mt-2" />
+					<LazyImage
 						src="/img/superpower-new.svg"
 						alt="The Superpower Institute logo"
 						class="block h-12 w-auto"
@@ -44,9 +45,9 @@
 					work. We acknowledge their Elders, past and present.
 				</p>
 				<p class="flex">
-					<img class="h-8 mr-4" src="/img/aboriginal-flag.svg" alt="Aboriginal flag" />
-					<img class="h-8 mr-4" src="/img/lgbtqi-flag.svg" alt="LGBTQI flag" />
-					<img class="h-8" src="/img/tsi-flag.svg" alt="Torres Strait Islands flag" />
+					<LazyImage class="h-8 mr-4" src="/img/aboriginal-flag.svg" alt="Aboriginal flag" />
+					<LazyImage class="h-8 mr-4" src="/img/lgbtqi-flag.svg" alt="LGBTQI flag" />
+					<LazyImage class="h-8" src="/img/tsi-flag.svg" alt="Torres Strait Islands flag" />
 				</p>
 			</div>
 			<div class="mt-16 md:mt-0">
@@ -84,10 +85,10 @@
 				<div class="flex items-center justify-between mt-16">
 					<div class="flex gap-8 items-center">
 						<a href="https://openmethane.org" target="_blank">
-							<img src="/img/om-new.svg" alt="Open Methane logo" class="block h-7 w-auto mt-2" />
+							<LazyImage src="/img/om-new.svg" alt="Open Methane logo" class="block h-7 w-auto mt-2" />
 						</a>
 						<a href="https://www.superpowerinstitute.com.au/" target="_blank">
-							<img
+							<LazyImage
 								src="/img/superpower-new.svg"
 								alt="The Superpower Institute logo"
 								class="block h-10 w-auto"

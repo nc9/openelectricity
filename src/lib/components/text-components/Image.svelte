@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { urlFor } from '$lib/sanity';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	// import type { CustomBlockComponentProps } from '@portabletext/svelte';
 
 	// Property custom blocks receive from @portabletext/svelte when redered
@@ -18,9 +19,9 @@
 
 <figure class="py-12 my-12">
 	{#if hasStyle}
-		<img class="border rounded-xl shadow-lg" src={hasImageUrl} alt={portableText.value.alt} />
+		<LazyImage class="border rounded-xl shadow-lg" src={hasImageUrl} alt={portableText.value.alt} />
 	{:else}
-		<img src={hasImageUrl} alt={portableText.value.alt} />
+		<LazyImage src={hasImageUrl} alt={portableText.value.alt} />
 	{/if}
 
 	{#if portableText.value.alt}

@@ -1,6 +1,7 @@
 <script>
 	import Checkbox from '$lib/components/form-elements/Checkbox.svelte';
 	import RadioBigButton from '$lib/components/form-elements/RadioBigButton.svelte';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	import { modelLogoPath as _modelLogoPath } from '../page-data-options/models';
 
 	/** @type {Record<string, string>} */
@@ -65,7 +66,7 @@
 
 		<div class="flex items-center text-mid-grey justify-between text-xs">
 			<span class="w-20 grayscale">
-				<img src={/** @type {any} */ (modelLogoPath)[model.organisation]} alt="{model.organisation} logo" />
+				<LazyImage src={/** @type {any} */ (modelLogoPath)[model.organisation]} alt="{model.organisation} logo" />
 			</span>
 			<div>
 				{model.year}

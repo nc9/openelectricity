@@ -1,6 +1,7 @@
 <script>
 	import { format } from 'date-fns';
 	import { urlFor } from '$lib/sanity';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	import RichText from '$lib/components/text-components/RichText.svelte';
 	import IconChevronLeft from '$lib/icons/ChevronLeft.svelte';
 	import Meta from '$lib/components/Meta.svelte';
@@ -49,16 +50,18 @@
 						{#each data.author as author, i (i)}
 							<span class={`w-20 h-20 block grayscale relative ${i > 0 ? '-left-3' : 'left-0'}`}>
 								{#if author.image}
-									<img
+									<LazyImage
 										class="rounded-full border border-white"
 										src={urlFor(author.image).width(100).height(100).url()}
 										alt={author.image.alt}
+										eager={true}
 									/>
 								{:else}
-									<img
+									<LazyImage
 										class="rounded-full border border-white p-2"
 										src="/favicon.png"
 										alt="author"
+										eager={true}
 									/>
 								{/if}
 							</span>
@@ -89,7 +92,12 @@
 {#if hasCover}
 	<div class="max-w-none lg:container pb-12 md:py-4 relative z-10">
 		<figure>
-			<img class="mx-auto block" src={urlFor(data.cover).height(1390).url()} alt={data.cover.alt} />
+			<LazyImage
+				class="mx-auto block"
+				src={urlFor(data.cover).height(1390).url()}
+				alt={data.cover.alt}
+				eager={true}
+			/>
 			{#if data.cover.alt}
 				<figcaption>{data.cover.alt}</figcaption>
 			{/if}
@@ -120,7 +128,7 @@
 		<div class="flex items-center">
 			{#each data.author as author, i (i)}
 				<span class={`w-20 h-20 block grayscale relative ${i > 0 ? '-left-3' : 'left-0'}`}>
-					<img
+					<LazyImage
 						class="rounded-full border border-white"
 						src={urlFor(author.image).width(100).height(100).url()}
 						alt={author.image.alt}

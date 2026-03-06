@@ -5,6 +5,7 @@
 	import { goto } from '$app/navigation';
 
 	import Meta from '$lib/components/Meta.svelte';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 	import Filters from './components/Filters.svelte';
 	import {
 		regionOptions,
@@ -167,7 +168,7 @@
 
 	<hr class="my-10" /> -->
 
-	<img
+	<LazyImage
 		src="https://upload.wikimedia.org/wikipedia/commons/1/19/Under_construction_graphic.gif"
 		alt="Under construction"
 		class="w-1/2 mx-auto"

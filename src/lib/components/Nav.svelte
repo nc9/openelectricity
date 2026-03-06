@@ -3,6 +3,7 @@
 	import { afterNavigate } from '$app/navigation';
 	import { dataTrackerLink } from '$lib/stores/app';
 	import { fly } from 'svelte/transition';
+	import LazyImage from '$lib/components/LazyImage.svelte';
 
 	/**
 	 * @typedef {Object} NavItem
@@ -42,7 +43,7 @@
 		>
 			<a href="/" class="">
 				<h1 class="m-0 w-[200px]">
-					<img class="block" src="/img/logo.svg" alt="Open Electricity" />
+					<LazyImage class="block" src="/img/logo.svg" alt="Open Electricity" eager={true} />
 				</h1>
 			</a>
 		</div>
