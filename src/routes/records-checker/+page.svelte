@@ -169,7 +169,7 @@
 
 	<img
 		src="https://upload.wikimedia.org/wikipedia/commons/1/19/Under_construction_graphic.gif"
-		alt="Under construction"
+		alt="Page under construction"
 		class="w-1/2 mx-auto"
 	/>
 
